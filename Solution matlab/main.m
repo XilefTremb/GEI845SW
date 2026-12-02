@@ -51,7 +51,7 @@ pL0 = uLINK(ID.LLEG_J5).p;
 
 % Generation des empreintes de pas ----------------------------------------
 stride = 0.020;
-nSteps = 6;
+nSteps = 10;
 
 % Positions initiales des pieds
 init.R = pR0;
@@ -93,8 +93,8 @@ end
 % Parametres temporels
 dt = 0.01; % pas de temps
 Tinit = 1.0; % maintien position initiale
-Tds = 0.1; % double support
-Tss = 0.4; % simple support
+Tds = 0.4; % double support
+Tss = 0.8; % simple support
 Tend = 1.0; % maintien position finale
 
 % Nombre d'echantillons par phase
