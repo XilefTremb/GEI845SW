@@ -35,14 +35,14 @@ pL0 = uLINK(ID.LLEG_J5).p;
 %========================================================= 2. Parametres
 % Marche
 stride = 0.020;
-nSteps = 6;
+nSteps = 10;
 stepHeight = 0.020;
 
 % Temps
 dt = 0.01;
 Tinit = 1.0;   % maintien initial
-Tds = 0.1;   % double support
-Tss = 0.4;   % simple support
+Tds = 0.4;   % double support
+Tss = 0.8;   % simple support
 Tend = 1.0;   % maintien final
 
 % LIPM
