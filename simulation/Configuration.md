@@ -4,7 +4,7 @@ Voici les étapes à suivre pour éxécuter la simulation à l'aide de WSL.
 ## Setup wsl
 Installer ubuntu 24.04 sous WSL en suivant les étape du [guide officiel](https://learn.microsoft.com/en-us/windows/wsl/install)
 
-ubuntu 24.04 est la version par défaut au moment de la rédaction de ce guide donc la commande ```wsl --intall``` intalle cette version.
+ubuntu 24.04 est la version par défaut au moment de la rédaction de ce guide donc la commande ```wsl --intall Ubuntu-24.04``` intalle cette version.
 
 ## Installation des dépendances
 1. Ouvrir un invite de commande windows
@@ -91,8 +91,9 @@ changer la ligne 14 pour celle-ci:
 
 ## Simulation de la marche
 1. Copier le fichier de commandes de joints généré dans le dossier "gei845_ws" sous le nom "dynamic_test.txt"
-1. Il faut avoir 2 terminaux wsl ouvert dans le dossier de projet "gei845_ws"
-2. Dans le premier terminal, démarez le controlleur de marche : 
-```ros2 run darwin_control dynamic_walk```
-2. Dans le second terminal, démarez la simulation : 
+2. Il faut avoir 2 terminaux wsl ouvert dans le dossier de projet "gei845_ws"
+3. Dans le premier terminal, démarez la simulation : 
 ```ros2 launch darwin_gazebo darwin_gazebo.launch.xml```
+4. attendre que la simulation démarre
+5. Dans le second terminal, démarez le controlleur de marche : 
+```ros2 run darwin_control dynamic_walk```

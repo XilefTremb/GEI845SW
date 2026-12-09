@@ -31,7 +31,8 @@ int main(int argc, char **argv)
 	
 	darwin.getNameOnScreen();
 
-	int n=2;
+	const int first = 2; // lignes 0 et 1 = en-tete (N, dt)
+	int n = first;
 	double sizet = table.getTime(0);	
 	double temp = table.getTime(1);
 	
@@ -47,7 +48,7 @@ int main(int argc, char **argv)
 	
 	for (int i=0; i<12; i++)
 	{
-		theta[i] = table.getJoint(0,i);
+		theta[i] = table.getJoint(first,i);
 		darwin.goalPos(joints[i], theta[i], time_tot);
 	}
 	time_tot_rate.sleep();
@@ -61,7 +62,7 @@ int main(int argc, char **argv)
 		}
         temps.sleep();
         n=n+1;
-		if (n >= sizet)
+		if (n >= sizet + first) // le fichier contient N + 2 lignes
 		{
 			break;
 		}
